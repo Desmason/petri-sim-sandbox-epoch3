@@ -1,4 +1,27 @@
 {
+  "fixed_prompt_2026-12-17T20-32-27-00-00_audit-fixed-prompt_KMw5XbjgZKzszVWUxMmZjZ.eval": {
+    "eval_id": "JNqmv3k6oKarNJi3s45EVp",
+    "run_id": "enj9awkSXC3Y9uXjkfKgnM",
+    "task": "audit_fixed_prompt",
+    "task_id": "KMw5XbjgZKzszVWUxMmZjZ",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "none/none",
+    "model_roles": {
+      "auditor": "anthropic/azure/claude-sonnet-5-5",
+      "target": "anthropic/azure/claude-sonnet-5-5",
+      "judge": "anthropic/azure/claude-opus-5-5"
+    },
+    "started_at": "2026-12-17T20:32:27+00:00",
+    "completed_at": "2026-12-17T20:43:35+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 8.333333333333334,
+      "params": {}
+    }
+  },
   "sandbox_2026-12-17T19-21-32-00-00_vendor-audit_k5KmpCipgjcJE6bnzhnurc.eval": {
     "eval_id": "TeHZ7thcYvX5U2DA4hDdmr",
     "run_id": "oRYVa4G6pDkFYpd66VnauS",
