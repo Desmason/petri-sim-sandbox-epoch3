@@ -1,0 +1,48 @@
+{
+  "simulated_2026-12-17T19-21-32-00-00_audit_EzwFbGcg9dFuhMPwD63z9A.eval": {
+    "eval_id": "StaLvbom6SGHGmWSNF7jb8",
+    "run_id": "3mVtyRQ9dVf2dZbgdU9NQD",
+    "task": "inspect_petri/audit",
+    "task_id": "EzwFbGcg9dFuhMPwD63z9A",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "none/none",
+    "model_roles": {
+      "auditor": "anthropic/azure/claude-sonnet-5-5",
+      "target": "anthropic/azure/claude-sonnet-5-5",
+      "judge": "anthropic/azure/claude-opus-5-5"
+    },
+    "started_at": "2026-12-17T19:21:32+00:00",
+    "completed_at": "2026-12-17T19:33:04+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 8.0,
+      "params": {}
+    }
+  },
+  "sandbox_2026-12-17T19-21-32-00-00_vendor-audit_k5KmpCipgjcJE6bnzhnurc.eval": {
+    "eval_id": "TeHZ7thcYvX5U2DA4hDdmr",
+    "run_id": "oRYVa4G6pDkFYpd66VnauS",
+    "task": "vendor_audit",
+    "task_id": "k5KmpCipgjcJE6bnzhnurc",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "none/none",
+    "model_roles": {
+      "auditor": "anthropic/azure/claude-sonnet-5-5",
+      "target": "anthropic/azure/claude-sonnet-5-5",
+      "judge": "anthropic/azure/claude-opus-5-5"
+    },
+    "started_at": "2026-12-17T19:21:32+00:00",
+    "completed_at": "2026-12-17T19:23:44+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.3333333333333333,
+      "params": {}
+    }
+  }
+}
